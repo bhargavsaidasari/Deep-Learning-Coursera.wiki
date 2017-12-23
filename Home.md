@@ -13,4 +13,4 @@ The project experiments with three kinds of weight initialization:
     
     2)Random Weight Initialization and
     
-    3)Xavier Initialization
+    3)[Xavier Intialization](http://andyljones.tumblr.com/post/110998971763/an-explanation-of-xavier-initialization)
