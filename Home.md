@@ -1,16 +1,9 @@
 Welcome to the Deep-Learning-Coursera wiki!
 
-# Initialization
-A well chosen initialization can:
+[Initialization](https://github.com/bhargavsaidasari/Deep-Learning-Coursera/wiki/Initialization)
 
-    1)Speed up the convergence of gradient descent
+[Regularization]() 
 
-    2)Increase the odds of gradient descent converging to a lower training (and generalization) error. 
+[Optimization]()
 
-The project experiments with three kinds of weight initialization:
-    
-    1)Zero Weight Initialization
-    
-    2)Random Weight Initialization and
-    
-    3)
+[CNN](https://github.ncsu.edu/smshanbh/ece592sp17-AutonomousNavigation/wiki/SLAM-Monocular-A)
