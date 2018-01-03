@@ -6,4 +6,4 @@ Welcome to the Deep-Learning-Coursera wiki!
 
 [Optimization]()
 
-[CNN](https://github.ncsu.edu/smshanbh/ece592sp17-AutonomousNavigation/wiki/SLAM-Monocular-A)
+[CNN](https://github.com/bhargavsaidasari/Deep-Learning-Coursera/wiki/Convolutional-Neural-Networks)
