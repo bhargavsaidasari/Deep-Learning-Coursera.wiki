@@ -25,3 +25,32 @@ There are three types of layers in a CNN:
 
      3)FullyConnected
 
+Classic CNN case study:
+
+1)LeNet-5[1]: Used for Recognizing HandWritten Digits.
+
+2)AlexNet[2]: Local Response Normalization Layer. Obsolete now.
+
+3)VGG-16[3] : 16 layers have weights. Convolution Filters and Pooling Filters across the entire architectr identical.
+
+"Very Very Deep Neural Networks" have the problem of vanishing and exploding gradients.Gradient Descent performs sub optimally. Solution is to use Residual layers. Can replicate the identity function without any hassle. Therefore promised to work atleast as good as the implementations that contain less layers.
+
+Network in Network- One by One Convolution. Useful to decrease the number of channels.
+
+Data Augmentation Techniques:
+
+    1)Mirroring
+ 
+    2)Random Cropping
+
+    3)Colour Shifting
+
+References:
+
+     [1]LeCun, Yann, et al. "Gradient-based learning applied to document recognition." Proceedings of the IEEE 86.11 (1998): 2278-2324.
+
+    [2] Krizhevsky, Alex, Ilya Sutskever, and Geoffrey E. Hinton. "Imagenet classification with deep convolutional neural networks." Advances in neural information processing systems. 2012.
+
+    [3]Simonyan, Karen, and Andrew Zisserman. "Very deep convolutional networks for large-scale image recognition." arXiv preprint arXiv:1409.1556 (2014).
+
+
