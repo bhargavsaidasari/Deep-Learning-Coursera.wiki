@@ -45,6 +45,16 @@ Data Augmentation Techniques:
 
     3)Colour Shifting
 
+Object Classification: Only one object in a image. Either exists or doesn't
+
+Object Localization: Bounding Box information along with the Object Classification Information
+
+Landmark Detection: A set of descriptors corresponding to an object
+
+Object Detection: Sliding Window Approach: Object Classification + Slide Window Across the Image.Expensive Computationally. 
+
+Bounding Box with Sliding Window .YOLO algorithm is the way over it.
+
 References:
 
      [1]LeCun, Yann, et al. "Gradient-based learning applied to document recognition." Proceedings of the IEEE 86.11 (1998): 2278-2324.
