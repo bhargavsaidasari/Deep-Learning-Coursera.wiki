@@ -55,6 +55,10 @@ Object Detection: Sliding Window Approach: Object Classification + Slide Window 
 
 Bounding Box with Sliding Window .YOLO algorithm is the way over it.
 
+**Face Recognition:** One Shot Learning. Conventional CNN's with image as the input and multiple class output won't work. Learn a  Similarity Function. Input two faces and find out how similar or different they are.
+
+
+
 References:
 
      [1]LeCun, Yann, et al. "Gradient-based learning applied to document recognition." Proceedings of the IEEE 86.11 (1998): 2278-2324.
